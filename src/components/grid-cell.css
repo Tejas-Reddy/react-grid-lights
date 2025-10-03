@@ -1,0 +1,12 @@
+.grid-cell {
+    background: transparent;
+    border: 1px solid black;
+    border-radius: 8px;
+    height: 0px;
+    width: 80px;
+    padding-bottom: 100%;
+}
+
+.grid-cell-active {
+    background-color: #1A33FF;
+}

@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+.grid-light-main-con {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 100vh;
+}
+
+.title {
+    margin-bottom: 24px;
+    font-family: "Nunito", sans-serif;
+    font-weight: bold;
+    font-style: normal;
+    font-size: 24px;
+}
+
+.grid-con {
+    border: 2px solid black;
+    padding: 18px;
+    border-radius: 12px;
+    background-color: #fff;
+}
+
+.grid-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.grid {
+    display: grid;
+    max-width: 300px;
+    width: 100%;
+    padding: 20px;
+    gap: 20px;
+}
